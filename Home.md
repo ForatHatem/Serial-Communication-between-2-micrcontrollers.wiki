@@ -1,24 +1,24 @@
 Welcome to the project's wiki section. my project is to have two microcontrollers to communication together using either UART, SPI, or I2C.
 
-# Introduction
+## Introduction
 I am using MSP430FR6989 microcontroller from Texas Instruments, and PIC24FJ1024GB610 from Microchip 
 
-# Debounce
+## Debounce
 
 
-# UART
+## UART
 
 
-# SPI
+## SPI
 
 
-# I2C
+## I2C
 
 
-# LCD
+## LCD
 
 
-# PCB
+## PCB
 
 
-# Reference Documents
+## Reference Documents
